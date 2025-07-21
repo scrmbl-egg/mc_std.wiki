@@ -1,4 +1,5 @@
-### Welcome to the _mc_std_ wiki!
+***
+**Welcome to the _mc_std_ wiki!**
 ***
 This wiki includes the **full documentation** of the datapack/library, <ins>with 
 examples</ins>!
