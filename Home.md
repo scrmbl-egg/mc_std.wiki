@@ -10,7 +10,7 @@ to make use of this library, go to this (WIP) page, which will teach you properl
 the numerous functions the datapack offers, with examples.
 ***
 Once the usage of the library functions is clear, you can consult the following pages:
-- ### Namespaces (WIP)
+- ### [Namespaces](https://github.com/scrmbl-egg/mc_std/wiki/Namespaces)
    Explains the multiple namespaces of the datapack, and which ones are meant
 to be used, and which ones aren't.
 - ### Function modules (WIP)
