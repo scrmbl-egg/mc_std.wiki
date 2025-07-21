@@ -10,9 +10,14 @@ to make use of this library, go to this (WIP) page, which will teach you properl
 the numerous functions the datapack offers, with examples.
 ***
 Once the usage of the library functions is clear, you can consult the following pages:
-- Namespaces (WIP)
-- Function modules (WIP)
-- Predicates (WIP)
-- Tags (WIP)
+- ### Namespaces (WIP)
+   Explains the multiple namespaces of the datapack, and which ones are meant
+to be used, and which ones aren't.
+- ### Function modules (WIP)
+   Lists the various function modules/directories available for use.
+- ### Predicates (WIP)
+   Lists the available predicates.
+- ### Tags (WIP)
+   Lists the available entity and block tags of the library.
 
 
